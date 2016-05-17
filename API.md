@@ -19,7 +19,7 @@
 ````js
 {
   "restaurantName": String
-  "restaurantDescription": String
+  "bundleDescription": String
 }
 ````
 
