@@ -7,7 +7,7 @@
 > Cookie: token=_API_KEY_
 
 #### Response
-````js
+> ````js
 {
   "exist": Boolean
 }
@@ -24,7 +24,7 @@
 ````
 
 #### Response
-````js
+> ````js
 {
   "bundleId": Number
 }
@@ -42,7 +42,7 @@
 ````
 
 #### Response
-````js
+> ````js
 {
 }
 ````
