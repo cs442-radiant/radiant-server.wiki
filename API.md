@@ -9,7 +9,7 @@
 #### Response
 > ````js
 {
-  "exist": Boolean
+  "exists": Boolean
 }
 ````
 
