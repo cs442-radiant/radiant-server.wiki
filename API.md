@@ -2,6 +2,9 @@
 * HTTP 200: OK
 * HTTP 4xx: Some kind of error
 
+### Date representation
+* RFC 3339 (e.g. 2016-05-20T13:02:01Z)
+
 # GET /restaurant/:name
 #### Request
 > Cookie: token=_API_KEY_
