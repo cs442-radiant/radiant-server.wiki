@@ -13,7 +13,7 @@
 }
 ````
 
-# GET /bundle
+# POST /bundle
 #### Request
 > Cookie: token=_API_KEY_
 ````js
