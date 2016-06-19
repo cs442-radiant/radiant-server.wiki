@@ -6,9 +6,6 @@
 * RFC 3339 (e.g. 2016-05-20T13:02:01Z)
 
 # GET /restaurant/:name
-#### Request
-> Cookie: token=_API_KEY_
-
 #### Response
 > ````js
 {
@@ -18,7 +15,6 @@
 
 # POST /bundle
 #### Request
-> Cookie: token=_API_KEY_
 ````js
 {
   "restaurantName": String
@@ -35,7 +31,6 @@
 
 # POST /sample
 #### Request
-> Cookie: token=_API_KEY_
 ````js
 {
   "bundleId": Number
@@ -47,5 +42,20 @@
 #### Response
 > ````js
 {
+}
+````
+
+# POST /location
+#### Request
+````js
+{
+  "WiFiList": []
+}
+````
+
+#### Response
+> ````js
+{
+  "restaurantName": String
 }
 ````
